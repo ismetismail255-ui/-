@@ -1,0 +1,26 @@
+h1{text-align: center;font-size: 8em; shadow: 6px 6px 6px rgba(0,0,0,0.3);}
+p{text-align: center;font-size: 4em; shadow: 4px 4px 4px rgba(0,0,0,0.3);}
+.dropdown{display: inline-block;}
+.dropdown button{margin: 10px 5px;
+background-color: hsl(256, 63%, 51%);
+color: rgb(0, 115, 255);
+padding: 10px 15px;
+font-size: 16px;
+border: none;
+cursor: pointer;
+}
+.dropdown a{display: block;
+padding: 10px 15px;
+text-decoration: none;
+color: rgb(162, 37, 234);
+}
+.dropdown .content{position: absolute;
+background-color: #c3b2df;
+min-width: 160px;
+box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+z-index: 1;
+display: none;
+}
+.dropdown:hover .content{display: block; }
+.dropdown:hover button{background-color: hsl(265, 24%, 71%);}
+.dropdown a:hover{background-color: hsl(316, 43%, 77%);}
